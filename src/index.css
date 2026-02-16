@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-page text-ink antialiased font-body text-base leading-relaxed;
+  }
+}
+
+@layer components {
+  .readiness-circle-bg {
+    stroke: rgba(17, 17, 17, 0.08);
+  }
+
+  .readiness-circle-fg {
+    stroke: #8b0000;
+    transform-origin: 50% 50%;
+    transform: rotate(-90deg);
+  }
+}
+
